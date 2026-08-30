@@ -1,0 +1,42 @@
+﻿------ Build started: Project: Automatic LED, Configuration: Debug AVR ------
+Build started.
+Project "Automatic LED.cproj" (default targets):
+Target "PreBuildEvent" skipped, due to false condition; ('$(PreBuildEvent)'!='') was evaluated as (''!='').
+Target "CoreBuild" in file "C:\Program Files (x86)\Atmel\Atmel Studio 6.0\Vs\Compiler.targets" from project "C:\Users\Us\Documents\Atmel Studio\Automatic LED\Automatic LED\Automatic LED.cproj" (target "Build" depends on it):
+	Task "RunCompilerTask"
+		C:\Program Files (x86)\Atmel\Atmel Studio 6.0\make\make.exe all 
+		Building file: .././LED.c
+		Invoking: AVR/GNU C Compiler : (AVR_8_bit_GNU_Toolchain_3.4.1_830) 4.6.2
+		"C:\Program Files (x86)\Atmel\Atmel Studio 6.0\extensions\Atmel\AVRGCC\3.4.1.95\AVRToolchain\bin\avr-gcc.exe" -funsigned-char -funsigned-bitfields -O1 -fpack-struct -fshort-enums -g2 -Wall -c -std=gnu99 -MD -MP -MF "LED.d" -MT"LED.d" -MT"LED.o"  -mmcu=atmega32   -o"LED.o" ".././LED.c" 
+		.././LED.c: In function 'DIO_vInit':
+C:\Users\Us\Documents\Atmel Studio\Automatic LED\Automatic LED\LED.c(5,3): implicit declaration of function 'DIO_vsetPINDir' [-Wimplicit-function-declaration]
+		.././LED.c: In function 'LED_vTurnOn':
+C:\Users\Us\Documents\Atmel Studio\Automatic LED\Automatic LED\LED.c(9,2): implicit declaration of function 'DIO_write' [-Wimplicit-function-declaration]
+		.././LED.c: In function 'LED_vToggle':
+C:\Users\Us\Documents\Atmel Studio\Automatic LED\Automatic LED\LED.c(17,2): implicit declaration of function 'DIO_toggle' [-Wimplicit-function-declaration]
+		Finished building: .././LED.c
+		Building target: Automatic LED.elf
+		Invoking: AVR/GNU Linker : (AVR_8_bit_GNU_Toolchain_3.4.1_830) 4.6.2
+		"C:\Program Files (x86)\Atmel\Atmel Studio 6.0\extensions\Atmel\AVRGCC\3.4.1.95\AVRToolchain\bin\avr-gcc.exe" -o "Automatic LED.elf"  "Automatic LED.o" DIO.o LED.o   -Wl,-Map="Automatic LED.map" -Wl,--start-group -Wl,-lm  -Wl,--end-group  -mmcu=atmega32  
+		Finished building target: Automatic LED.elf
+		"C:\Program Files (x86)\Atmel\Atmel Studio 6.0\extensions\Atmel\AVRGCC\3.4.1.95\AVRToolchain\bin\avr-objcopy.exe" -O ihex -R .eeprom -R .fuse -R .lock -R .signature  "Automatic LED.elf" "Automatic LED.hex"
+		"C:\Program Files (x86)\Atmel\Atmel Studio 6.0\extensions\Atmel\AVRGCC\3.4.1.95\AVRToolchain\bin\avr-objcopy.exe" -j .eeprom  --set-section-flags=.eeprom=alloc,load --change-section-lma .eeprom=0  --no-change-warnings -O ihex "Automatic LED.elf" "Automatic LED.eep" || exit 0
+		"C:\Program Files (x86)\Atmel\Atmel Studio 6.0\extensions\Atmel\AVRGCC\3.4.1.95\AVRToolchain\bin\avr-objdump.exe" -h -S "Automatic LED.elf" > "Automatic LED.lss"
+		"C:\Program Files (x86)\Atmel\Atmel Studio 6.0\extensions\Atmel\AVRGCC\3.4.1.95\AVRToolchain\bin\avr-objcopy.exe" -O srec -R .eeprom -R .fuse -R .lock -R .signature  "Automatic LED.elf" "Automatic LED.srec"
+		"C:\Program Files (x86)\Atmel\Atmel Studio 6.0\extensions\Atmel\AVRGCC\3.4.1.95\AVRToolchain\bin\avr-size.exe" "Automatic LED.elf"
+		   text	   data	    bss	    dec	    hex	filename
+		   1544	      0	      0	   1544	    608	Automatic LED.elf
+	Done executing task "RunCompilerTask".
+	Using "RunOutputFileVerifyTask" task from assembly "C:\Program Files (x86)\Atmel\Atmel Studio 6.0\Vs\Compiler.Task.dll".
+	Task "RunOutputFileVerifyTask"
+				Program Memory Usage 	:	1544 bytes   4.7 % Full
+				Data Memory Usage 		:	0 bytes   0.0 % Full
+	Done executing task "RunOutputFileVerifyTask".
+Done building target "CoreBuild" in project "Automatic LED.cproj".
+Target "PostBuildEvent" skipped, due to false condition; ('$(PostBuildEvent)' != '') was evaluated as ('' != '').
+Target "Build" in file "C:\Program Files (x86)\Atmel\Atmel Studio 6.0\Vs\Avr.common.targets" from project "C:\Users\Us\Documents\Atmel Studio\Automatic LED\Automatic LED\Automatic LED.cproj" (entry point):
+Done building target "Build" in project "Automatic LED.cproj".
+Done building project "Automatic LED.cproj".
+
+Build succeeded.
+========== Build: 1 succeeded or up-to-date, 0 failed, 0 skipped ==========
